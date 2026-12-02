@@ -17,7 +17,7 @@ I am a Data Analyst with experience in SQL, Power BI, Python, Excel, Data Visual
 
 ☁️ [AWS Cloud Certification](https://github.com/jaiminipateldata-23/My-Certificates/blob/main/AWSCloudecertificate.pdf)
 
-🐍 [Python Certification](https://github.com/jaiminipateldata-23/My-Certificates/blob/main/Python%20certificate.pdf)
+🐍 [Python Certification](https://github.com/jaiminipateldata-23/My-Certificates/blob/main/Python.pdf)
 
 ## Technical Skills
 
